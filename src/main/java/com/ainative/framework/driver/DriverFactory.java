@@ -12,8 +12,10 @@ public final class DriverFactory {
         String browser = ConfigReader.get("browser");
         if (browser == null || browser.equalsIgnoreCase("chrome")) {
             WebDriverManager.chromedriver().setup();
-            return new ChromeDriver(BrowserOptions.chrome(
-                    ConfigReader.getBoolean("headless", false)));
+            boolean isLinuxOrCi = "true".equalsIgnoreCase(System.getenv("CI"))
+                    || System.getProperty("os.name", "").toLowerCase().contains("linux");
+            boolean headless = ConfigReader.getBoolean("headless", isLinuxOrCi);
+            return new ChromeDriver(BrowserOptions.chrome(headless));
         }
         throw new IllegalArgumentException("Unsupported browser: " + browser);
     }
