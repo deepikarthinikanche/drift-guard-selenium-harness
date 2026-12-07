@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "exportChatButton",
+  "failedLocator" : "exportChatButton",
+  "newLocator" : "button[aria-label=\"Export Chat Transcript\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 3045,
+  "source" : "OLLAMA_LLM"
+}

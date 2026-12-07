@@ -1,0 +1,1 @@
+{"scenarioId":15,"locatorKey":"sendButton","lookalikeTrap":true,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Send Chat Prompt']' (confidence=0.95)"}

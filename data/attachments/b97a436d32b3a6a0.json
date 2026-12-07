@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "stopButton",
+  "failedLocator" : "stopButton",
+  "newLocator" : "button[aria-label=\"Abort Generation\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 2804,
+  "source" : "OLLAMA_LLM"
+}

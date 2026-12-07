@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "chatInput",
+  "failedLocator" : "chatInput",
+  "newLocator" : "textarea[placeholder=\"Ask anything...\"]",
+  "confidence" : 0.8,
+  "healTimeMs" : 4903,
+  "source" : "OLLAMA_LLM"
+}

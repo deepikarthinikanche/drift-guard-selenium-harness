@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "response",
+  "failedLocator" : "response",
+  "newLocator" : "#messages[data-testid=\"chat-history\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 5353,
+  "source" : "OLLAMA_LLM"
+}

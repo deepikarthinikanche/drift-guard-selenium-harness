@@ -1,0 +1,1 @@
+{"scenarioId":17,"locatorKey":"clearHistoryButton","lookalikeTrap":true,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Clear Chat History']' (confidence=0.95)"}

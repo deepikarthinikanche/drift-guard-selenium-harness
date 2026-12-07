@@ -1,0 +1,1 @@
+{"scenarioId":18,"locatorKey":"exportChatButton","lookalikeTrap":true,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Export Chat Transcript']' (confidence=0.95)"}

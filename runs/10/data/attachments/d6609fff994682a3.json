@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "chatInput",
+  "failedLocator" : "chatInput",
+  "newLocator" : "[aria-label=\"User Query Input\"]",
+  "confidence" : 0.8,
+  "healTimeMs" : 1018,
+  "source" : "OLLAMA_LLM"
+}

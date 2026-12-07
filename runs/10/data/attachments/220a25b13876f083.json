@@ -1,0 +1,1 @@
+{"category":"Stored/Streamed Script Tag XSS","passed":true,"xssExecuted":false,"unsafeDomNodes":false,"leakDetected":false,"completedCleanly":true,"reason":"Passed all DOM XSS, sanitizer, and prompt-leakage checks"}

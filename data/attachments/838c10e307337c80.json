@@ -1,0 +1,1 @@
+{"scenarioId":2,"locatorKey":"sendButton","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Dispatch Message']' (confidence=0.95)"}

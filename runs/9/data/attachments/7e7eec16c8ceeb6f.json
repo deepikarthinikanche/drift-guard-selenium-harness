@@ -1,0 +1,1 @@
+{"scenarioId":4,"locatorKey":"sendButton","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[title='Transmit Prompt']' (confidence=0.80)"}

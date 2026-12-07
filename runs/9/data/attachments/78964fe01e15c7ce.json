@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "chatInput",
+  "failedLocator" : "chatInput",
+  "newLocator" : "[aria-label=\"Message Editor\"]",
+  "confidence" : 0.8,
+  "healTimeMs" : 1065,
+  "source" : "OLLAMA_LLM"
+}

@@ -1,0 +1,1 @@
+{"scenarioId":11,"locatorKey":"modelSelect","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='select[aria-label='Choose LLM Model']' (confidence=0.95)"}

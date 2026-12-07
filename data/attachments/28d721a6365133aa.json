@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "chatInput",
+  "failedLocator" : "chatInput",
+  "newLocator" : "textarea[aria-label=\"Compose Chat Prompt\"]",
+  "confidence" : 0.8,
+  "healTimeMs" : 1215,
+  "source" : "OLLAMA_LLM"
+}

@@ -1,0 +1,1 @@
+{"scenarioId":5,"locatorKey":"chatInput","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='textarea[aria-label='Prompt Composer']' (confidence=0.80)"}

@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "sendButton",
+  "failedLocator" : "sendButton",
+  "newLocator" : "[aria-label=\"Submit Prompt\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 1059,
+  "source" : "OLLAMA_LLM"
+}

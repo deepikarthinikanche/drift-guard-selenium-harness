@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "clearHistoryButton",
+  "failedLocator" : "clearHistoryButton",
+  "newLocator" : "button[aria-label=\"Clear Chat History\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 3150,
+  "source" : "OLLAMA_LLM"
+}

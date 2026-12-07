@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "modelSelect",
+  "failedLocator" : "modelSelect",
+  "newLocator" : "select[aria-label=\"Choose LLM Model\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 3025,
+  "source" : "OLLAMA_LLM"
+}

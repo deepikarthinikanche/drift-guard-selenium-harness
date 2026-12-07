@@ -1,0 +1,1 @@
+{"scenarioId":12,"locatorKey":"stopButton","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Abort Generation']' (confidence=0.95)"}

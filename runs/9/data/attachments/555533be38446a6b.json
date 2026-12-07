@@ -1,0 +1,1 @@
+{"runs":10,"minTtftMs":70.10,"p50TtftMs":72.30,"p95TtftMs":81.90,"maxTtftMs":81.90,"slaP95Ms":500.00,"peakInterTokenGapMs":40.50,"maxJitterSlaMs":350.00,"minChunkCount":17,"samples":[70.1, 71.5, 71.5, 72.1, 72.3, 72.4, 72.9, 73.2, 75.3, 81.9]}

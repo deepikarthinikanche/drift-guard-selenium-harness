@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "response",
+  "failedLocator" : "response",
+  "newLocator" : "div[aria-label=\"Model Reply Output\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 1258,
+  "source" : "OLLAMA_LLM"
+}

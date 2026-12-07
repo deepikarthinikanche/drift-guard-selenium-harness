@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "regenerateButton",
+  "failedLocator" : "regenerateButton",
+  "newLocator" : "button[aria-label=\"Regenerate AI Answer\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 3188,
+  "source" : "OLLAMA_LLM"
+}

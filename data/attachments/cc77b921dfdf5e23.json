@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "sendButton",
+  "failedLocator" : "sendButton",
+  "newLocator" : "button[aria-label=\"Dispatch Message\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 1434,
+  "source" : "OLLAMA_LLM"
+}

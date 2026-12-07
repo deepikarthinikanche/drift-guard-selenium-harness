@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "sendButton",
+  "failedLocator" : "sendButton",
+  "newLocator" : "button[title=\"Transmit Prompt\"]",
+  "confidence" : 0.8,
+  "healTimeMs" : 1097,
+  "source" : "OLLAMA_LLM"
+}

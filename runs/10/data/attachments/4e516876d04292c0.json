@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "copyResponseButton",
+  "failedLocator" : "copyResponseButton",
+  "newLocator" : "button[aria-label=\"Copy Assistant Reply\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 2843,
+  "source" : "OLLAMA_LLM"
+}

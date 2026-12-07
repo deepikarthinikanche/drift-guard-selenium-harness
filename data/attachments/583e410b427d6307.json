@@ -1,0 +1,1 @@
+{"scenarioId":13,"locatorKey":"regenerateButton","lookalikeTrap":false,"recovered":true,"correctTarget":true,"strategy":"Ollama LLM repaired CSS='button[aria-label='Regenerate AI Answer']' (confidence=0.95)"}

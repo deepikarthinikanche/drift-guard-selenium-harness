@@ -1,0 +1,8 @@
+{
+  "locatorKey" : "response",
+  "failedLocator" : "response",
+  "newLocator" : "section[aria-label=\"Assistant Response Stream\"]",
+  "confidence" : 0.95,
+  "healTimeMs" : 1041,
+  "source" : "OLLAMA_LLM"
+}
