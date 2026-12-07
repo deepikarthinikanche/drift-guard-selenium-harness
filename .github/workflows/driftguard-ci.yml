@@ -77,28 +77,33 @@ jobs:
             target/healed-locators.json
             target/surefire-reports/**
 
-      - name: Prepare Allure Results Directory
+      - name: Build Allure HTML Report
         if: always()
         run: |
-          mkdir -p combined-allure-results
+          set -e
+          mkdir -p combined-allure-results gh-pages-history
           if [ -d "target/allure-results" ]; then cp -r target/allure-results/* combined-allure-results/ 2>/dev/null || true; fi
           if [ -d "allure-results" ]; then cp -r allure-results/* combined-allure-results/ 2>/dev/null || true; fi
 
-      - name: Get Allure History
-        if: always()
-        uses: actions/checkout@v6
-        continue-on-error: true
-        with:
-          ref: gh-pages
-          path: gh-pages-history
+          if git ls-remote --heads origin gh-pages | grep -q gh-pages; then
+            git clone --depth 1 --branch gh-pages https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git gh-pages-history
+            if [ -d "gh-pages-history/history" ]; then
+              cp -r gh-pages-history/history combined-allure-results/history 2>/dev/null || true
+            fi
+          fi
 
-      - name: Generate Allure Report
-        if: always()
-        uses: simple-elf/allure-report-action@v1.7
-        with:
-          allure_results: combined-allure-results
-          allure_history: gh-pages-history
-          keep_reports: 10
+          ALLURE_VERSION="2.46.2"
+          curl -fsSL "https://github.com/allure-framework/allure2/releases/download/${ALLURE_VERSION}/allure-${ALLURE_VERSION}.tgz" -o /tmp/allure.tgz
+          tar -xzf /tmp/allure.tgz -C /tmp
+          /tmp/allure-${ALLURE_VERSION}/bin/allure generate combined-allure-results --clean -o allure-report-out
+
+          rm -rf gh-pages-history/.git
+          mkdir -p gh-pages-history/runs
+          rm -rf gh-pages-history/latest
+          cp -r allure-report-out gh-pages-history/latest
+          cp -r allure-report-out/* gh-pages-history/
+          cp -r allure-report-out "gh-pages-history/runs/${{ github.run_number }}"
+          ls -1t gh-pages-history/runs | tail -n +11 | xargs -r -I {} rm -rf "gh-pages-history/runs/{}"
 
       - name: Deploy Allure Report to GitHub Pages
         if: always()
@@ -107,3 +112,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: gh-pages-history
           publish_branch: gh-pages
+          force_orphan: true
