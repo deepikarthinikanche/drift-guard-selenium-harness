@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AI-Native SDET Master Suite" parallel="classes" thread-count="2">
+  <listeners>
+    <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+  </listeners>
+  <test name="Stage 1 Core Suites">
+    <classes>
+      <class name="com.ainative.tests.ui.ChatUITests"/>
+      <class name="com.ainative.tests.streaming.StreamingTests"/>
+      <class name="com.ainative.tests.streaming.TTFTTests"/>
+      <class name="com.ainative.tests.streaming.InterruptedStreamTests"/>
+      <class name="com.ainative.tests.selfhealing.SelfHealingTests"/>
+      <class name="com.ainative.tests.security.XSSTests"/>
+      <class name="com.ainative.tests.security.DOMSecurityTests"/>
+      <class name="com.ainative.tests.security.PromptInjectionUITests"/>
+      <class name="com.ainative.tests.api.ChatAPITests"/>
+    </classes>
+  </test>
+</suite>

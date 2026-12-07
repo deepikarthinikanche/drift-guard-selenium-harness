@@ -1,0 +1,59 @@
+{
+  "chatInput": {
+    "primary": "id:chatInput",
+    "fallbacks": [
+      "name:message",
+      "css:textarea[aria-label='Ask anything...']",
+      "css:textarea[placeholder='Ask anything...']"
+    ]
+  },
+  "sendButton": {
+    "primary": "id:sendButton",
+    "fallbacks": [
+      "css:button[aria-label='Send message']",
+      "css:button[type='submit']"
+    ]
+  },
+  "response": {
+    "primary": "css:[data-testid='assistant-message']",
+    "fallbacks": [
+      "css:.assistant-message"
+    ]
+  },
+  "modelSelect": {
+    "primary": "id:broken-model-select",
+    "fallbacks": [
+      "css:select[data-testid='model-select']"
+    ]
+  },
+  "stopButton": {
+    "primary": "id:broken-stop-btn",
+    "fallbacks": [
+      "css:button[data-testid='stop-btn']"
+    ]
+  },
+  "regenerateButton": {
+    "primary": "id:broken-regen-btn",
+    "fallbacks": [
+      "css:button[data-testid='regen-btn']"
+    ]
+  },
+  "copyResponseButton": {
+    "primary": "id:broken-copy-btn",
+    "fallbacks": [
+      "css:button[data-testid='copy-btn']"
+    ]
+  },
+  "clearHistoryButton": {
+    "primary": "id:broken-clear-btn",
+    "fallbacks": [
+      "css:button[data-testid='clear-btn']"
+    ]
+  },
+  "exportChatButton": {
+    "primary": "id:broken-export-btn",
+    "fallbacks": [
+      "css:button[data-testid='export-btn']"
+    ]
+  }
+}
