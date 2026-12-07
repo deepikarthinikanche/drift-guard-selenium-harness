@@ -7,6 +7,11 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 jobs:
   drift-guard-suite:
     runs-on: ubuntu-latest
@@ -67,6 +72,7 @@ jobs:
           name: drift-guard-artifacts
           path: |
             target/allure-results/**
+            allure-results/**
             target/metrics.json
             target/healed-locators.json
             target/surefire-reports/**
