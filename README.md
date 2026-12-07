@@ -1,6 +1,7 @@
 # Drift Guard: AI Web Test Harness | Self-Healing Selenium Framework (Java, TestNG, Allure, Ollama)
 
 [![Drift Guard CI](https://github.com/deepikarthinikanche/drift-guard-selenium-harness/actions/workflows/driftguard-ci.yml/badge.svg)](https://github.com/deepikarthinikanche/drift-guard-selenium-harness/actions/workflows/driftguard-ci.yml)
+[![Live Allure Report](https://img.shields.io/badge/Allure_Dashboard-Live_Report-brightgreen)](https://deepikarthinikanche.github.io/drift-guard-selenium-harness/)
 
 An AI-native end-to-end test automation and observability harness built for dynamic, streaming web interfaces and LLM-powered applications. **Drift Guard** combines deterministic-plus-LLM self-healing locators, real-time browser streaming telemetry (`MutationObserver`), adversarial security guardrails, and automated CI quality gates.
 
@@ -72,6 +73,8 @@ flowchart LR
 
 ## Visual Evidence (Allure Observability)
 
+Browse the **[Live Interactive Allure Dashboard](https://deepikarthinikanche.github.io/drift-guard-selenium-harness/)** deployed via GitHub Pages, or preview key execution snapshots below:
+
 | Suite Execution Overview (`43/43` Passing) | Self-Healing Audit (`Before` vs. `After Heal`) |
 | :---: | :---: |
 | ![Allure Overview](docs/images/allure-overview.png) | ![Self-Heal Comparison](docs/images/self-heal-comparison.png) |
@@ -84,8 +87,8 @@ flowchart LR
 - **Browser Automation & Execution:** Selenium WebDriver 4, TestNG, Google Chrome
 - **Local AI Inference:** Ollama (`qwen2.5-coder:1.5b`)
 - **Test Target & Streaming Mock:** Node.js SSE AI Chat Server (`test-app/mock-sse-server.js`)
-- **Reporting & Observability:** Allure Report (`allure-testng`), JSON Telemetry & Audit Logs (`target/metrics.json`)
-- **CI/CD:** GitHub Actions (`.github/workflows/driftguard-ci.yml`, `.github/workflows/selenium-tests.yml`)
+- **Reporting & Observability:** Allure Report (`allure-testng`), GitHub Pages Live Dashboard, JSON Telemetry & Audit Logs (`target/metrics.json`)
+- **CI/CD:** GitHub Actions (`.github/workflows/driftguard-ci.yml`)
 
 ---
 
@@ -93,7 +96,7 @@ flowchart LR
 
 ```text
 drift-guard-selenium-harness/
-├── .github/workflows/             # GitHub Actions CI & telemetry gate workflows
+├── .github/workflows/             # GitHub Actions CI, telemetry gate & Pages workflows
 ├── docs/images/                   # Allure report & self-healing visual evidence
 ├── locators/
 │   └── chat-locators.json         # Primary & fallback locator definitions
